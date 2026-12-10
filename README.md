@@ -101,7 +101,7 @@ An academic digital library experience focused on organising and discovering lea
 - Advanced Diploma in ICT
 - Diploma in ICT Application Development — Durban University of Technology
 - Big Data Analytics Certificate — ORT South Africa
-- Introduction to Critical Infrastructure Protection — Certification
+
 
 ## Let's connect
 
