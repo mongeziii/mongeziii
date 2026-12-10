@@ -55,33 +55,31 @@ My work brings together software development and data analytics. I enjoy buildin
 
 ## Selected projects
 
-> These are portfolio summaries. Add the real repository links below after confirming the repository names and making sure each project is ready for public viewing.
-
-### 🌍 Earth Pulse — Earth observation analytics
+###  Earth Pulse — Earth observation analytics
 
 An analytics project developed for the NASA Space Apps Challenge 2026 theme *Dancing with the SARs*. The project is designed around an API-first workflow for exploring Earth-observation change using SAR data.
 
 **Focus:** Python · Streamlit · Earth observation · SAR data · Data analysis
 
-### 🚌 RouteWise — Smart Public Transport Tracker
+###  RouteWise — Smart Public Transport Tracker
 
 A smart public transport concept addressing unpredictable transport schedules through route planning, simulated vehicle tracking, travel alerts, fare calculation and delay-prediction ideas.
 
 **Focus:** React Native · TypeScript · Expo · Firebase
 
-### 📈 Wirecard — Financial forensic analysis
+###  Wirecard — Financial forensic analysis
 
 A financial analytics and BI project exploring company performance, financial warning indicators, earnings quality, governance, forecasting and valuation modelling.
 
 **Focus:** Python · Pandas · Streamlit · Matplotlib · Financial analytics · Machine learning
 
-### 🐾 PetCare — Event and community platform
+###  PetCare — Event and community platform
 
 An ASP.NET MVC application concept for managing pet-related events and community participation, including event administration, registration and attendance workflows.
 
 **Focus:** C# · ASP.NET MVC · Entity Framework · SQL Server
 
-### 📚 Digital Nexus — Academic digital library
+###  Digital Nexus — Academic digital library
 
 An academic digital library experience focused on organising and discovering learning resources, with a frontend experience and Omeka Classic integration.
 
